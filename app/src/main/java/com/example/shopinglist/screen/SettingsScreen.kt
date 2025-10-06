@@ -24,7 +24,6 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun SettingsScreen() {
     var showMessage by remember { mutableStateOf(false) }
-
     Column(
         modifier = Modifier
             .fillMaxSize()

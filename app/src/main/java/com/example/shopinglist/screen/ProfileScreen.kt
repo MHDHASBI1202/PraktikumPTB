@@ -79,7 +79,6 @@ fun ProfileScreen() {
         }
     }
 }
-
 @Composable
 fun ProfileInfoRow(label: String, value: String) {
     Row(

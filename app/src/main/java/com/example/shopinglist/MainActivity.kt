@@ -113,7 +113,7 @@ fun AppNavigation() {
                         drawerNavItems.find { it.route == currentRoute }?.title ?: "App"
                     } ?: "Shopping List") },
                     navigationIcon = {
-                        IconButton(onClick = { scope.launch { drawerState.open() } }) { // Buka Drawer [cite: 223]
+                        IconButton(onClick = { scope.launch { drawerState.open() } }) {
                             Icon(Icons.Default.Menu, contentDescription = "Menu Drawer")
                         }
                     },
@@ -169,15 +169,15 @@ fun AppNavigation() {
 
                 composable(
                     route = Screen.Profile.route,
-                    enterTransition = { slideInHorizontally(initialOffsetX = { 1000 }, animationSpec = tween(500)) + fadeIn(animationSpec = tween(500)) }, // Slide In dari kanan [cite: 424, 425]
-                    exitTransition = { slideOutHorizontally(targetOffsetX = { -1000 }, animationSpec = tween(500)) + fadeOut(animationSpec = tween(500)) } // Slide Out ke kiri [cite: 441, 403]
+                    enterTransition = { slideInHorizontally(initialOffsetX = { 1000 }, animationSpec = tween(500)) + fadeIn(animationSpec = tween(500)) },
+                    exitTransition = { slideOutHorizontally(targetOffsetX = { -1000 }, animationSpec = tween(500)) + fadeOut(animationSpec = tween(500)) }
                 ) {
                     ProfileScreen()
                 }
 
                 composable(
                     route = Screen.Settings.route,
-                    enterTransition = { expandVertically(expandFrom = Alignment.Top, animationSpec = tween(500)) + fadeIn(animationSpec = tween(500)) }, // Animasi masuk dari atas
+                    enterTransition = { expandVertically(expandFrom = Alignment.Top, animationSpec = tween(500)) + fadeIn(animationSpec = tween(500)) },
                     exitTransition = { fadeOut(animationSpec = tween(500)) }
                 ) {
                     SettingsScreen()
